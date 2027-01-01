@@ -1,0 +1,38 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: wslcd
+  title: wslcd
+  description: >-
+    Command-line helper that turns a Windows path such as C:\temp into the
+    matching WSL path and changes to that directory. For people who work in
+    a WSL shell and copy paths from Windows.
+  tags:
+    - go
+    - cli
+    - wsl
+    - nix
+    - publish-github-release
+  annotations:
+    github.com/project-slug: michaelkc/wslcd
+  links:
+    - url: https://github.com/michaelkc/wslcd/releases
+      title: Releases (binaries and .deb packages)
+      icon: github
+      type: release
+    - url: https://github.com/michaelkc/wslcd/actions/workflows/ci.yml
+      title: "CI: CI"
+      icon: dashboard
+      type: ci
+    - url: https://github.com/michaelkc/wslcd/actions/workflows/release.yml
+      title: "CI: Release"
+      icon: dashboard
+      type: ci
+    - url: https://github.com/michaelkc/wslcd/blob/main/README.md
+      title: README (install and usage)
+      icon: docs
+      type: docs
+spec:
+  type: tool
+  lifecycle: production
+  owner: user:default/michaelkc
