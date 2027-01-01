@@ -19,9 +19,9 @@ metadata:
     - url: https://github.com/michaelkc/wslcd/releases
       title: Releases (binaries and .deb packages)
       icon: github
-      type: release
+      type: releases
     - url: https://github.com/michaelkc/wslcd/actions/workflows/ci.yml
-      title: "CI: CI"
+      title: "CI: build"
       icon: dashboard
       type: ci
     - url: https://github.com/michaelkc/wslcd/actions/workflows/release.yml
@@ -31,7 +31,7 @@ metadata:
     - url: https://github.com/michaelkc/wslcd/blob/main/README.md
       title: README (install and usage)
       icon: docs
-      type: docs
+      type: documentation
 spec:
   type: tool
   lifecycle: production
